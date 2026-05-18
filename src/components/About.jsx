@@ -92,6 +92,7 @@ const About = () => {
                 <p className="text-slate-500 text-sm">HSC: <span className="text-white font-medium">75%</span></p>
                 <p className="text-slate-500 text-sm">SSC: <span className="text-white font-medium">89%</span></p>
               </div>
+              
             </div>
           </div>
         </motion.div>
